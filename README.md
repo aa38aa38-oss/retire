@@ -6,6 +6,8 @@
 2. [退休後：怎麼繼續理財與投資](docs/2-after-retirement.md)
 3. [由前兩者決定：該在幾歲退休](docs/3-when-to-retire.md)
 
+附錄：[網路上的退休流派](docs/4-popular-schools.md)（FIRE、Coast FIRE、高股息、正 2、水桶等）
+
 議題 3 的試算可重跑（需要 numpy）：
 
 ```bash
