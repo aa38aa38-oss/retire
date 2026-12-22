@@ -1,0 +1,11 @@
+# 個人資料只放本機，不進版本控制
+private/
+*.local.*
+*.xlsx
+*.xls
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.pdf
+__pycache__/
