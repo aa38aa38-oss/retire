@@ -17,6 +17,8 @@
 | **黃金／全天候派** | 股、債、黃金分散，減少大跌 | 高提領率多來自 1970 年後的美國回測 | [Portfolio Charts](https://portfoliocharts.com/portfolios/golden-butterfly-portfolio/)、[反方：ERN](https://earlyretirementnow.com/2026/07/27/risk-parity-swr-series-part-64/) |
 | **Die With Zero** | 趁健康時花錢換體驗，不必留太多 | 壽命與醫療費難以預測 | [Kiplinger](https://www.kiplinger.com/retirement/retirement-planning/the-die-with-zero-rule-of-retirement)、[反方：ERN](https://earlyretirementnow.com/2023/10/06/how-useful-is-the-die-with-zero-retirement-approach-swr-series-part-60) |
 
+各流派需要存多少，見[回測結果](5-backtest.md)。
+
 ## 2. Coast FIRE 怎麼算？
 
 > **現在需要的金額 ＝ 退休時需要的金額 ÷（1＋實質報酬率）^ 距離退休的年數**

@@ -8,6 +8,8 @@
 
 附錄：[網路上的退休流派](docs/4-popular-schools.md)（FIRE、Coast FIRE、高股息、正 2、水桶等）
 
+附錄：[各流派回測，到底要存多少](docs/5-backtest.md)（1871–2026 年美國資料）
+
 議題 3 的試算可重跑（需要 numpy）：
 
 ```bash
